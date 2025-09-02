@@ -1,0 +1,28 @@
+export const FORMATIONS = {
+  "4-3-3": [
+    { role: "GK", x: 50, y: 95 },
+    { role: "RB", x: 80, y: 75 },
+    { role: "CB", x: 65, y: 80 },
+    { role: "CB", x: 35, y: 80 },
+    { role: "LB", x: 20, y: 75 },
+    { role: "CM", x: 50, y: 60 },
+    { role: "CM", x: 70, y: 55 },
+    { role: "CM", x: 30, y: 55 },
+    { role: "RW", x: 80, y: 30 },
+    { role: "ST", x: 50, y: 20 },
+    { role: "LW", x: 20, y: 30 },
+  ],
+  "4-4-2": [
+    { role: "GK", x: 50, y: 95 },
+    { role: "RB", x: 80, y: 75 },
+    { role: "CB", x: 65, y: 80 },
+    { role: "CB", x: 35, y: 80 },
+    { role: "LB", x: 20, y: 75 },
+    { role: "RM", x: 80, y: 50 },
+    { role: "CM", x: 65, y: 55 },
+    { role: "CM", x: 35, y: 55 },
+    { role: "LM", x: 20, y: 50 },
+    { role: "ST", x: 60, y: 25 },
+    { role: "ST", x: 40, y: 25 },
+  ],
+};
